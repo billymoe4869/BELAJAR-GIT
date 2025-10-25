@@ -17,3 +17,11 @@ apa itu branch?
 - stagging area = tempat memilih perubahan mana yang pantas masuk ke proyek
 - history = tempat semua commit tersimpan secara permanen
 dua area (stagging area dan history akan history akan tersimpan di folder tersembunyi (.git))
+
+git Remote
+    penghubung antara repository lokal(komputer pribadi) dan repository yang disimpan di server luar
+    seperti gitHub, gitLab, bitBucket, dll
+# fungsi git remote :
+ 1. mengirim perubahan dari komputer ke server
+ 2. mengambil update(perubahan) dari server ke komputer
+ 3. bekerja kolaboratif dengan orang lain
