@@ -1,0 +1,19 @@
+Git Command (local)
+- git init = untuk meng inisialisai repo git di komputer kita;
+- git add <file(s)> = menambahkan file ke area stagging, yang akan dimasukan pada commit berikutnya
+- git status = menampilkan status file, mana yang di modif, belum di add, atau sudah siap di commit
+- git commit = menyimpan perubahan yang sudah di stage
+- git config = mengatur konfigurasi git seperti nama, email, editor, branch default, dan credential
+- git branch = melihat, membuat, dan menghapus branch
+- git help = menampilkan dokumentasi resmi untuk perintah git apapun
+
+apa itu branch? 
+    dalam git, branch adalah jalur pengembangan terpisah dari jalur utama (biasanya 
+    bernama main atau master), setiap branch mempunyai versi file yang diubah tanpa 
+    mengganggu branch lain 
+
+3 area pada repo git
+- working tree = adalah folder proyek yang berisi semua file dan folder aktual yang bisa di buka, edit, hapus, tambahkan
+- stagging area = tempat memilih perubahan mana yang pantas masuk ke proyek
+- history = tempat semua commit tersimpan secara permanen
+dua area (stagging area dan history akan history akan tersimpan di folder tersembunyi (.git))
